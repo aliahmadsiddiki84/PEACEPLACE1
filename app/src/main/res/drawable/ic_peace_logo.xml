@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Warm sun -->
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M54,26 A14,14 0 1,0 54,54 A14,14 0 1,0 54,26 Z" />
+    <!-- Rolling green anime hill -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M14,76 Q34,54 56,66 Q78,50 94,76 L94,90 L14,90 Z" />
+    <!-- Cute cottage -->
+    <path
+        android:fillColor="#FFFBEB"
+        android:pathData="M43,58 L65,58 L65,74 L43,74 Z" />
+    <path
+        android:fillColor="#FB7185"
+        android:pathData="M39,59 L54,45 L69,59 Z" />
+    <path
+        android:fillColor="#92400E"
+        android:pathData="M51,64 L57,64 L57,74 L51,74 Z" />
+    <!-- Sakura petals -->
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M32,34 A3.5,3.5 0 1,0 32,41 A3.5,3.5 0 1,0 32,34 Z M76,30 A3,3 0 1,0 76,36 A3,3 0 1,0 76,30 Z" />
+</vector>
